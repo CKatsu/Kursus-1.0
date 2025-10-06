@@ -1,0 +1,85 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    border-radius: 0px;
+
+}
+
+.header {
+    padding: 5px 0;
+    position: fixed;
+    top: 5px;
+    width: 100%;
+    background-color: black; 
+    text-align: center; 
+}
+
+h1 {
+    font-size: 45px;
+    font-family: helvetica;
+    color: white;
+    text-align:inherit;
+    
+}
+
+
+html, body {
+    background-color: white;
+    backdrop-filter:calc(var(--blur) * .5);
+   
+}
+
+.container {
+    display:contents ;
+    justify-content: center;
+    align-items: center center;
+    height: 100vh; 
+    justify-content: top;
+    size: auto;
+    position: relative;
+}
+
+.container img {
+    width: 15%; 
+    height: 30%; 
+    position: absolute;
+    top: 80px;
+    left: 42%;
+}
+
+.dog {
+    height: 200px;
+    width: 200px;
+}
+
+.login-table {
+    margin-top: 20px; 
+    border-collapse: collapse; 
+}
+  
+  .login-table td {
+    padding: 10px; 
+}
+  
+  .login-table input {
+    width: 200px; 
+}
+
+  .polystation {
+    font-weight: bold;
+}
+
+  #Judul {
+    font-weight:bolder;
+}
+  h1 {
+    font-size: 40px;
+  }
+  
+  p {
+    color: rgb(34, 128, 236);
+  }
+
+  body {
+    background-color: cadetblue;
+  }
